@@ -1,0 +1,1 @@
+This repository includes code and data for "Noradrenergic stimulation reverses systems consolidation in humans" by V. Krenz, A. Alink, T. Sommer, B. Roozendaal & S. Schwabe
